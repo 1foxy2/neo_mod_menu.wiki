@@ -1,1 +1,1 @@
-to replace mod's icon simple create a folder in instance folder named ```modicons``` and place png there with mod's id as a name.
+to replace mod's icon simple create a folder in instance folder named ```modicons``` and place png there with mod's id as a name (maybe will move to resourcepack but not sure whats better).
