@@ -1,5 +1,6 @@
 to create custom badge create a resourcepack and create a folder assets/mod_menu/badge/, in there create json file with any name. for example coolmodpack_examplebadge.json.
-```{
+```
+{
   "name": "example",
   "fill_color": [
     1,
