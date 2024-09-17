@@ -1,1 +1,1 @@
-basically add "parentid=modid1, modid2, modid3" into mod_parents option. parentid can be real mod's id or fake
+basically add "parentid=modid1, modid2, modid3" (without ```"``` if in config screen) into mod_parents option. parentid can be real mod's id or fake
