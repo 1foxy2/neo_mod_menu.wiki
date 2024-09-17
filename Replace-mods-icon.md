@@ -1,1 +1,1 @@
-to replace mod's icon simple create a folder in instance folder named ```modicons``` and place png there with mod's id as a name (maybe will move to resourcepack but not sure whats better).
+to replace mod's icon create a resourcepack. in it create folder ```assets/mod_menu/modicon``` and place png there with mod's id as a name. if your main image is not square, you can add second by renaming it to modid_small.png
